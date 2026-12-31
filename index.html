@@ -2,31 +2,61 @@
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tự làm vision board 2027</title>
 <style>
-body{margin:0;background:#fbfaff;color:#2b2a4c;font:17px/1.65 system-ui,sans-serif}
-main{max-width:680px;margin:auto;padding:32px 18px 64px}
-h1{font-size:2rem;line-height:1.2} h2{font-size:1.3rem;margin-top:2em}
-table{border-collapse:collapse;width:100%} th,td{border:1px solid #ddd8ee;padding:8px;text-align:left;vertical-align:top}
-code{background:#eeebfa;padding:1px 5px;border-radius:5px}
-pre{white-space:pre-wrap;background:#fff;border:1px solid #ddd8ee;border-radius:14px;padding:16px;font-size:14px;max-height:420px;overflow:auto}
-button{font:600 17px system-ui,sans-serif;background:#5b4fa8;color:#fff;border:0;border-radius:999px;padding:13px 26px;cursor:pointer}
+body{margin:0;background:#f5f9fd;color:#14263f;font:17px/1.65 system-ui,sans-serif}
+main{max-width:700px;margin:auto;padding:28px 18px 72px}
+h1{font-size:2rem;line-height:1.2} h2{font-size:1.35rem;margin-top:2.2em;border-top:1px solid #d5e3f0;padding-top:1em} h3{font-size:1.08rem;margin-top:1.6em}
+video{width:100%;border-radius:16px;background:#091228;aspect-ratio:16/9}
+a{color:#0b63b6}
+table{border-collapse:collapse;width:100%} th,td{border:1px solid #d5e3f0;padding:8px;text-align:left;vertical-align:top}
+code{background:#e3eef9;padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid #d5e3f0;border-radius:12px;padding:14px;font-size:14px;max-height:380px;overflow:auto}
+.cmd{display:flex;gap:8px;align-items:center;margin:12px 0} .cmd pre{flex:1;min-width:0;margin:0}
+button{font:600 16px system-ui,sans-serif;background:#0b63b6;color:#fff;border:0;border-radius:999px;padding:12px 22px;cursor:pointer;min-height:44px}
+button.mini{padding:8px 16px}
+summary{cursor:pointer;font-weight:600;padding:8px 0}
 </style></head><body><main>
 <h1>Tự làm vision board 2027 của riêng bạn</h1>
-<p>Bạn không cần biết lập trình. Bạn trả lời vài câu hỏi, AI dựng cho bạn một trang web, rồi bạn nhờ nó sửa dần đến khi ưng.</p>
-<h2>Chuẩn bị (5 phút)</h2>
-<ul>
-<li>Một tài khoản <a href="https://claude.ai">claude.ai</a>, dùng trên laptop cho dễ.</li>
-<li>Vài tấm ảnh bạn thích (không bắt buộc, thêm sau cũng được).</li>
-<li>Ảnh chụp 1–3 giao diện bạn thấy đẹp (Pinterest, app đang dùng). Rất đáng làm: đỡ phải sửa đi sửa lại.</li>
-</ul>
-<h2>Các bước</h2>
-<ol>
-<li>Mở claude.ai, tạo cuộc trò chuyện mới.</li>
-<li>Bấm nút <b>Chép prompt</b> ở cuối trang và dán vào, rồi gửi.</li>
-<li>Trả lời từng câu. Cứ viết như nói chuyện, không cần hay.</li>
+<p>Bạn không cần biết lập trình. Bạn trả lời vài câu hỏi, AI dựng cho bạn một trang web, rồi bạn nhờ nó sửa dần đến khi ưng. Xem video giới thiệu (tiếng Anh, có tiếng) trước nhé:</p>
+<video controls playsinline preload="metadata" poster="poster.jpg" src="video.mp4"></video>
+<h2>Chọn một trong hai cách</h2>
+<table>
+<tr><th></th><th>Cách A: Claude web</th><th>Cách B: Claude Code</th></tr>
+<tr><td>Phí</td><td>Dùng được gói Free (có giới hạn lượt)</td><td><b>Cần gói trả phí</b> (Pro trở lên), gói Free không dùng được</td></tr>
+<tr><td>Cài đặt</td><td>Không cần cài gì</td><td>Cài app Claude trên máy tính</td></tr>
+<tr><td>Ai làm</td><td>Bạn tự tải file, tự bấm</td><td>Claude tự tạo file, tự kiểm tra, tự đẩy lên GitHub khi bạn đồng ý</td></tr>
+</table>
+<p>Chưa chắc thì chọn <b>cách A</b>.</p>
+<p>Chuẩn bị chung: vài tấm ảnh bạn thích (thêm sau cũng được) và 1–3 ảnh chụp giao diện bạn thấy đẹp.</p>
+<h2 id="cach-a">Cách A: Claude web</h2>
+<ol start="1">
+<li>Mở <a href="https://claude.ai">claude.ai</a>, đăng ký hoặc đăng nhập, tạo cuộc trò chuyện mới.</li>
+<li>Chép prompt <b>Tiếng Việt</b> (hoặc <b>English</b>) ở <a href="#prompt">cuối trang</a>, dán vào rồi gửi.</li>
+<li>Trả lời từng câu. Cứ viết như nói chuyện.</li>
 <li>Đọc bản tóm tắt, thấy đúng thì bảo "xây đi".</li>
 <li>Tải file <code>.html</code> về, bấm đúp để mở bằng Chrome hoặc Edge.</li>
-<li>Dùng thử, rồi nhắn AI sửa. Mỗi lần nói 1–3 ý cụ thể.</li>
+<li>Dùng thử, rồi nhắn sửa. Mỗi lần nói 1–3 ý cụ thể.</li>
 </ol>
+<h2 id="cach-b">Cách B: Claude Code (tự động hơn)</h2>
+<ol start="1">
+<li>Cài app Claude cho <a href="https://claude.ai/claude-code/desktop-download?platform=win">Windows</a> hoặc <a href="https://claude.ai/claude-code/desktop-download?platform=mac">macOS</a>, đăng nhập bằng tài khoản có gói trả phí, mở tab <b>Code</b>.</li>
+<li>Tạo một thư mục trống, ví dụ <code>vision-board</code>, rồi chọn thư mục đó trong app.</li>
+<li>Chép prompt <b>Claude Code</b> (tiếng Việt hoặc English) ở <a href="#prompt">cuối trang</a>, dán vào rồi gửi.</li>
+<li>Trả lời câu hỏi. Claude tự viết file, tự mở thử, tự sửa.</li>
+<li>Khi Claude xin phép chạy lệnh, <b>đọc rồi mới bấm đồng ý</b>. Không hiểu thì hỏi "lệnh này làm gì?".</li>
+</ol>
+<p>Thích dùng terminal hơn app? Cài bằng một trong hai lệnh rồi gõ <code>claude</code> trong thư mục đó.</p>
+<p>Windows (PowerShell):</p>
+<div class="cmd"><pre>irm https://claude.ai/install.ps1 | iex</pre><button class="mini">Chép</button></div>
+<p>macOS:</p>
+<div class="cmd"><pre>curl -fsSL https://claude.ai/install.sh | bash</pre><button class="mini">Chép</button></div>
+<h3>Bạn đưa gì cho Claude để nó làm hộ</h3>
+<table>
+<tr><th>Đưa được</th><th>Không bao giờ đưa</th></tr>
+<tr><td>Tên đăng nhập GitHub</td><td>Mật khẩu, mã xác nhận, token</td></tr>
+<tr><td>Project URL và publishable key của Supabase</td><td><code>secret</code> key, <code>service_role</code> key</td></tr>
+<tr><td>Ảnh, mục tiêu, sở thích màu sắc</td><td>Số thẻ, số tài khoản, giấy tờ</td></tr>
+</table>
+<p>Đăng nhập thì <b>bạn tự làm</b> trong cửa sổ trình duyệt mà công cụ mở ra.</p>
 <h2>Cách nhờ sửa cho trúng ý</h2>
 <table>
 <tr><th>Đừng nói</th><th>Nên nói</th></tr>
@@ -41,10 +71,29 @@ button{font:600 17px system-ui,sans-serif;background:#5b4fa8;color:#fff;border:0
 <li>Đừng gõ mật khẩu, số thẻ, số tài khoản vào cuộc trò chuyện.</li>
 <li>Trước khi thay bằng file mới, bấm <b>tải bản sao lưu</b> trong app.</li>
 </ul>
+<h2 id="github">Tạo tài khoản GitHub và đưa app lên mạng</h2>
+<p>Chỉ cần khi bạn muốn mở app trên điện thoại hoặc gửi link. Dùng trên một máy thì bỏ qua.</p>
+<h3>1. Tạo tài khoản</h3>
+<ol start="1">
+<li>Mở <a href="https://github.com/signup">github.com/signup</a>, nhập email, mật khẩu và tên đăng nhập. Tên này sẽ hiện trong link của bạn.</li>
+<li>Nhập mã xác nhận GitHub gửi vào email, rồi đăng nhập. Gói miễn phí là đủ.</li>
+<li>Nên bật xác thực hai lớp: <b>Settings → Password and authentication</b>.</li>
+</ol>
+<h3>2. Nhớ trước khi đăng</h3>
+<p>Trang GitHub Pages là <b>công khai</b>, mà app chứa chuyện riêng của bạn. Chỉ đăng <b>bản đã khóa bằng mật khẩu</b> (mã hóa). Prompt Claude Code đã yêu cầu làm việc này; nếu dùng Claude web, hãy nhắn: "làm cho mình bản khóa bằng mật khẩu, mã hóa AES, để đăng lên GitHub Pages".</p>
+<h3>3a. Nhờ Claude Code đăng (cách B)</h3>
+<p>Nhắn: "Đưa bản khóa lên GitHub Pages giúp mình, tên GitHub của mình là ...". Claude sẽ xin phép cài công cụ <code>gh</code> rồi mở trang đăng nhập GitHub cho bạn tự đăng nhập.</p>
+<h3>3b. Tự đăng bằng tay (cách A)</h3>
+<ol start="1">
+<li>Trên GitHub bấm <b>+ → New repository</b>, đặt tên, chọn <b>Public</b>, bấm <b>Create repository</b>.</li>
+<li>Bấm <b>uploading an existing file</b>, đổi tên file app đã khóa thành <code>index.html</code>, kéo vào, bấm <b>Commit changes</b>.</li>
+<li>Vào <b>Settings → Pages → Deploy from a branch</b>, chọn <b>main</b> và <b>/ (root)</b>, bấm <b>Save</b>.</li>
+<li>Đợi 1–2 phút, mở <code>https://TEN-CUA-BAN.github.io/TEN-REPO/</code>.</li>
+</ol>
 <h2>Đồng bộ laptop và điện thoại bằng Supabase (làm sau, khi đã ưng app)</h2>
 <p>Supabase là kho dữ liệu trên mạng, có gói miễn phí. Gói này có thể <b>tạm dừng</b> project nếu khoảng một tuần không ai dùng; vào trang Supabase bấm Restore là chạy lại.</p>
 <h3>0. Đăng ký tài khoản Supabase (miễn phí, không cần thẻ)</h3>
-<ol>
+<ol start="1">
 <li>Mở <a href="https://supabase.com/dashboard/sign-up">trang đăng ký Supabase</a>.</li>
 <li>Chọn <b>một</b> trong hai cách: bấm <b>Continue with GitHub</b> (nếu đã có GitHub), hoặc điền <b>Email</b>, <b>Password</b> rồi bấm <b>Sign up</b>.</li>
 <li>Nếu đăng ký bằng email: mở hộp thư, bấm link xác nhận Supabase gửi (không thấy thì xem mục Spam), rồi đăng nhập.</li>
@@ -52,14 +101,14 @@ button{font:600 17px system-ui,sans-serif;background:#5b4fa8;color:#fff;border:0
 </ol>
 <p>Mật khẩu ở bước này là của <b>tài khoản Supabase</b>. Nó khác mật khẩu database (bước 1) và khác mật khẩu đăng nhập app (bước 3). Nên lưu cả ba trong trình quản lý mật khẩu.</p>
 <h3>1. Tạo project</h3>
-<ol>
+<ol start="1">
 <li>Trong Supabase, bấm <b>New project</b>.</li>
 <li>Đặt tên, ví dụ <code>vision-2027</code>, chọn vùng Singapore. Đặt mật khẩu database và lưu lại.</li>
 <li>Bấm <b>Create new project</b>, đợi một hai phút cho máy chủ sẵn sàng.</li>
 </ol>
 <h3>2. Tạo bảng lưu dữ liệu</h3>
 <p>Vào <b>SQL Editor → New query</b>, dán đoạn dưới đây rồi bấm <b>Run</b>. Đoạn này tạo bảng và chỉ cho đúng tài khoản của bạn đọc dữ liệu.</p>
-<pre>create table if not exists public.vision_state (
+<div class="cmd"><pre>create table if not exists public.vision_state (
   user_id    uuid primary key default auth.uid() references auth.users (id) on delete cascade,
   data       jsonb not null,
   updated_at timestamptz not null default now()
@@ -74,9 +123,9 @@ create policy "chi chu tai khoan" on public.vision_state
   with check ((select auth.uid()) = user_id);
 
 revoke all on public.vision_state from anon;
-grant select, insert, update, delete on public.vision_state to authenticated;</pre>
+grant select, insert, update, delete on public.vision_state to authenticated;</pre><button class="mini">Chép</button></div>
 <h3>3. Tạo tài khoản đăng nhập cho app</h3>
-<ol>
+<ol start="1">
 <li><b>Authentication → Users → Add user</b>: nhập email, mật khẩu, chọn <b>Auto Confirm User</b>.</li>
 <li>Trong cài đặt đăng nhập của Authentication, tắt <b>Allow new users to sign up</b> để người lạ không đăng ký được.</li>
 </ol>
@@ -84,11 +133,12 @@ grant select, insert, update, delete on public.vision_state to authenticated;</p
 <p>Bạn cần <b>Project URL</b> và <b>publishable key</b> (hoặc <code>anon</code> key). Hai thứ này được phép để trong app.</p>
 <p><b>Đừng bao giờ</b> gửi cho AI hay bỏ vào app: mật khẩu, <code>secret</code> key, <code>service_role</code> key.</p>
 <h3>5. Nhờ AI thêm đồng bộ</h3>
-<p>Bấm <b>Chép prompt đồng bộ</b> ở cuối trang, dán vào đúng cuộc trò chuyện đã làm app. Nhận file mới thì mở lên, đăng nhập bằng email và mật khẩu ở bước 3, trên cả hai máy.</p>
+<p>Chép prompt <b>Thêm đồng bộ Supabase</b> ở <a href="#prompt">cuối trang</a>, dán vào đúng cuộc trò chuyện đã làm app. Nhận file mới thì mở lên, đăng nhập bằng email và mật khẩu ở bước 3, trên cả hai máy.</p>
 <p>Trước khi thay file, nhớ tải bản sao lưu. Đổi một thứ trên máy này, xem máy kia có nhận được không rồi mới yên tâm dùng.</p>
 <h2>Mở app trên điện thoại</h2>
-<p>Hỏi AI: "làm sao mở app này trên điện thoại của mình mà không ai khác đọc được?".</p>
-<h2>Prompt tiếng Việt</h2><p><button data-copy="p0">Chép prompt</button> <span role="status"></span></p><pre id="p0">Bạn là người đồng hành lập kế hoạch và là nhà thiết kế. Hãy giúp mình biến các mục tiêu 2027 thành một app vision board mà sáng nào mình cũng muốn mở. Nói chuyện với mình bằng tiếng Việt.
+<p>Mở link GitHub Pages ở trên bằng điện thoại, nhập mật khẩu khóa, rồi chọn <b>Thêm vào màn hình chính</b> trong menu trình duyệt.</p>
+<h2 id="prompt">Các prompt để chép</h2>
+<details id="p0"><summary>Tiếng Việt</summary><pre>Bạn là người đồng hành lập kế hoạch và là nhà thiết kế. Hãy giúp mình biến các mục tiêu 2027 thành một app vision board mà sáng nào mình cũng muốn mở. Nói chuyện với mình bằng tiếng Việt.
 
 BƯỚC 1: HỎI MÌNH
 Hỏi TỪNG CÂU MỘT, đợi mình trả lời rồi mới hỏi tiếp. Câu trả lời còn mơ hồ thì hỏi thêm một câu ngắn.
@@ -122,7 +172,7 @@ BƯỚC 3: SỬA DẦN
 
 Lưu ý: không đưa lời khuyên y tế hay đầu tư cụ thể; việc liên quan sức khỏe thì nhắc mình hỏi bác sĩ.
 
-Bắt đầu bằng câu hỏi số 1.</pre><h2>English prompt</h2><p><button data-copy="p1">Copy prompt</button> <span role="status"></span></p><pre id="p1">You are my planning partner and a designer. Help me turn my 2027 goals into a vision board app I want to open every morning. Talk to me in English.
+Bắt đầu bằng câu hỏi số 1.</pre></details><p><button data-copy="p0">Chép: Tiếng Việt</button> <span role="status"></span></p><details id="p1"><summary>English</summary><pre>You are my planning partner and a designer. Help me turn my 2027 goals into a vision board app I want to open every morning. Talk to me in English.
 
 STEP 1: ASK ME
 Ask ONE question at a time and wait for my answer. If an answer is vague, ask one short follow-up.
@@ -156,7 +206,7 @@ Give me the file, how to open it in 2 lines, then ask what to change. Keep my sa
 
 No specific medical or investment advice; for health actions remind me to ask a doctor.
 
-Start with question 1.</pre><h2>Prompt đồng bộ</h2><p><button data-copy="p2">Chép prompt đồng bộ</button> <span role="status"></span></p><pre id="p2">Hãy thêm đồng bộ giữa laptop và điện thoại cho app này bằng Supabase. Mình đã tạo bảng public.vision_state (user_id uuid khóa chính mặc định auth.uid(), data jsonb, updated_at timestamptz), đã bật Row Level Security và đã tạo sẵn tài khoản đăng nhập.
+Start with question 1.</pre></details><p><button data-copy="p1">Chép: English</button> <span role="status"></span></p><details id="p2"><summary>Thêm đồng bộ Supabase (dùng sau khi đã có app)</summary><pre>Hãy thêm đồng bộ giữa laptop và điện thoại cho app này bằng Supabase. Mình đã tạo bảng public.vision_state (user_id uuid khóa chính mặc định auth.uid(), data jsonb, updated_at timestamptz), đã bật Row Level Security và đã tạo sẵn tài khoản đăng nhập.
 
 Yêu cầu:
 - Chỉ dùng fetch tới REST và Auth của Supabase, không thêm thư viện.
@@ -164,12 +214,100 @@ Yêu cầu:
 - Tự tải về khi mở app, tự gửi lên sau khi mình thay đổi. Mất mạng vẫn dùng được và đồng bộ sau.
 - Không được làm mất dữ liệu: máy mới đăng nhập không được ghi đè dữ liệu trên mạng; hai máy cùng sửa thì hợp nhất; ảnh tự thêm chỉ giữ ở máy đó.
 - Giữ nguyên dữ liệu mình đang có.
-Trước khi đưa file, thử các trường hợp trên bằng máy chủ giả và nói rõ phần nào chưa thử được với Supabase thật.</pre>
+Trước khi đưa file, thử các trường hợp trên bằng máy chủ giả và nói rõ phần nào chưa thử được với Supabase thật.</pre></details><p><button data-copy="p2">Chép: Thêm đồng bộ Supabase (dùng sau khi đã có app)</button> <span role="status"></span></p><details id="p3"><summary>Claude Code (tiếng Việt)</summary><pre>Bạn là người đồng hành lập kế hoạch và là nhà thiết kế. Hãy giúp mình biến các mục tiêu 2027 thành một app vision board mà sáng nào mình cũng muốn mở. Nói chuyện với mình bằng tiếng Việt.
+
+BƯỚC 1: HỎI MÌNH
+Hỏi TỪNG CÂU MỘT, đợi mình trả lời rồi mới hỏi tiếp. Câu trả lời còn mơ hồ thì hỏi thêm một câu ngắn.
+1. Mục tiêu 2027 của mình theo từng mảng: sức khỏe, tài chính, tình yêu và gia đình, công việc, du lịch, bản thân, học tập. Bỏ mảng nào cũng được.
+2. Mỗi mục tiêu cần xong tháng mấy?
+3. Vì sao từng mục tiêu quan trọng với mình?
+4. Hiện mình đang ở đâu với từng mục tiêu (xuất phát điểm)?
+5. Mỗi ngày mình dành được bao nhiêu phút? Lịch cố định nào không tính?
+6. Điều gì thường làm mình bỏ cuộc?
+7. Ba từ mình muốn là trong năm 2027?
+8. Giao diện: mình thích màu gì, ghét màu gì, thích phong cách nào (mềm mại, tối giản, sổ dán ảnh, mạnh mẽ...)? Hãy đưa 3 gợi ý ngắn để mình chọn, và mời mình gửi ảnh mẫu.
+9. Giao diện app bằng tiếng Việt hay tiếng Anh? Mình dùng trên laptop, điện thoại hay cả hai?
+
+Sau đó tóm tắt trong 3-5 dòng và hỏi: "Mình xây luôn nhé?". Chờ mình đồng ý.
+
+BƯỚC 2: XÂY APP
+- Một file HTML duy nhất, CSS và JavaScript nằm bên trong. Không đăng nhập, không máy chủ, không thư viện. Chỉ được liên kết ngoài tới Google Fonts, chọn font hiển thị đúng tiếng Việt nếu giao diện tiếng Việt.
+- Chia mỗi mục tiêu thành các bước theo tháng đến hạn. Mỗi tháng có 3 việc, mỗi việc dưới 12 tiếng (từ), làm trong 5-30 phút, kèm một bản nhẹ 5 phút cho ngày mệt.
+- Mỗi ngày app chọn đúng 3 việc, trộn các mục tiêu, vừa với số phút của mình, và giữ nguyên cả ngày.
+- Mục tiêu nào bị bỏ 3 lần liên tiếp thì chuyển sang bản nhẹ, làm lại đủ 3 lần thì về bình thường. Báo cho mình biết nhẹ nhàng, không trách.
+- Màn hình: Bảng mơ ước, Hôm nay, Từng mục tiêu, Chỉnh sửa.
+- Cho mình tự thêm ảnh, sửa mục tiêu, tải bản sao lưu và khôi phục.
+- Lưu bằng localStorage, có phương án dự phòng nếu bị chặn. Tính ngày theo giờ máy.
+- Vừa màn hình điện thoại, nút đủ to để bấm, có chuyển động mượt nhưng tôn trọng chế độ giảm chuyển động.
+- Ảnh: chỉ dùng ảnh mình gửi, còn lại để khung trống đẹp.
+
+Trước khi đưa file, tự kiểm tra: đủ 3 việc mỗi ngày qua nhiều ngày giả lập, không lỗi, không tràn ngang trên điện thoại, file kết thúc bằng &lt;/html&gt;. Nói rõ phần nào bạn chưa kiểm tra được.
+
+BƯỚC 3: SỬA DẦN
+Đưa file, hướng dẫn mở trong 2 dòng, rồi hỏi mình muốn đổi gì. Mỗi lần sửa giữ nguyên dữ liệu mình đã lưu và đừng làm hỏng phần đang chạy tốt.
+
+Lưu ý: không đưa lời khuyên y tế hay đầu tư cụ thể; việc liên quan sức khỏe thì nhắc mình hỏi bác sĩ.
+
+Bắt đầu bằng câu hỏi số 1.
+
+BẠN ĐANG CHẠY TRONG CLAUDE CODE, HÃY TỰ LÀM NHIỀU NHẤT CÓ THỂ
+- Tự tạo file trong thư mục đang mở, tự mở bằng trình duyệt để kiểm tra trên cỡ laptop và điện thoại, tự sửa lỗi rồi mới báo mình.
+- Lưu ảnh mình đưa vào thư mục photos và nhúng vào app.
+- Trước khi cài công cụ, đẩy code hay đăng bất cứ thứ gì lên mạng: nói rõ sẽ làm gì và đợi mình đồng ý.
+- Không hỏi và không nhận mật khẩu, token, secret key qua khung chat. Cần đăng nhập thì mở cửa sổ để mình tự làm.
+- Nếu mình muốn đăng lên GitHub Pages: chỉ đăng bản mã hóa AES-GCM mở khóa bằng mật khẩu (PBKDF2). Viết script để mình tự gõ mật khẩu trong terminal. Repo chỉ chứa bản đã mã hóa, không chứa file gốc hay ảnh. Dùng email ẩn dạng TEN@users.noreply.github.com cho commit.
+- Viết README ngắn: cách mở, cách sửa, cách sao lưu.</pre></details><p><button data-copy="p3">Chép: Claude Code (tiếng Việt)</button> <span role="status"></span></p><details id="p4"><summary>Claude Code (English)</summary><pre>You are my planning partner and a designer. Help me turn my 2027 goals into a vision board app I want to open every morning. Talk to me in English.
+
+STEP 1: ASK ME
+Ask ONE question at a time and wait for my answer. If an answer is vague, ask one short follow-up.
+1. My 2027 goals by area: health, money, love and family, work, travel, personal, learning. I can skip any area.
+2. Which month does each goal need to be done?
+3. Why does each goal matter to me?
+4. Where am I now with each goal?
+5. How many minutes a day can I give? Which fixed activities don't count?
+6. What usually makes me quit?
+7. Three words I want to be in 2027?
+8. Look: colours I love and hate, and the style I like (soft, minimal, scrapbook, bold...). Offer 3 short directions and invite me to send reference pictures.
+9. App language, and will I use it on a laptop, a phone or both?
+
+Then summarise in 3-5 lines and ask: "Want me to build it?". Wait for my yes.
+
+STEP 2: BUILD
+- One HTML file with the CSS and JavaScript inside. No login, no backend, no libraries. Google Fonts is the only outside link.
+- Split each goal into monthly steps up to its deadline. Each month has 3 actions, each under 12 words and 5-30 minutes, plus a 5-minute low-energy version.
+- Each day the app picks exactly 3 actions, mixed across goals, within my minutes, and keeps them all day.
+- If I skip a goal 3 times in a row, switch it to low-energy until I finish it 3 times running. Tell me kindly, never blame.
+- Screens: My board, Today, each goal, Edit.
+- Let me add photos, edit goals, download a backup and restore it.
+- Save with localStorage, with a fallback if it is blocked. Use local dates.
+- Fit a phone screen, big tap targets, smooth motion that respects reduced motion.
+- Photos: only use ones I send; otherwise leave nice empty frames.
+
+Before handing over, check: exactly 3 actions on many simulated days, no errors, no sideways scroll on a phone, file ends with &lt;/html&gt;. Say what you could not check.
+
+STEP 3: IMPROVE
+Give me the file, how to open it in 2 lines, then ask what to change. Keep my saved data and don't break what works.
+
+No specific medical or investment advice; for health actions remind me to ask a doctor.
+
+Start with question 1.
+
+YOU ARE RUNNING IN CLAUDE CODE, DO AS MUCH AS YOU CAN YOURSELF
+- Create the files in the open folder, open them in a browser to test laptop and phone sizes, fix problems before reporting.
+- Keep my photos in a photos folder and embed them in the app.
+- Before installing a tool, pushing code or publishing anything: tell me exactly what you will do and wait for my yes.
+- Never ask for or accept passwords, tokens or secret keys in chat. When a login is needed, open the window and let me do it.
+- If I want GitHub Pages: publish only an AES-GCM encrypted copy unlocked by a passphrase (PBKDF2). Write a script so I type the passphrase in the terminal myself. The repository holds only the encrypted copy, never the original file or photos. Use a NAME@users.noreply.github.com commit email.
+- Write a short README: how to open, edit and back up.</pre></details><p><button data-copy="p4">Chép: Claude Code (English)</button> <span role="status"></span></p>
 </main>
 <script>
-document.querySelectorAll("[data-copy]").forEach(b => b.onclick = async () => {
-  const el = document.getElementById(b.dataset.copy), said = b.nextElementSibling;
-  try { await navigator.clipboard.writeText(el.textContent); said.textContent = "Đã chép." }
-  catch (e) { getSelection().selectAllChildren(el); said.textContent = "Đã bôi đen, hãy bấm chép." }
+async function copy(el, say) {
+  try { await navigator.clipboard.writeText(el.textContent); say("Đã chép") }
+  catch (e) { getSelection().selectAllChildren(el); say("Đã bôi đen, hãy bấm chép") }
+}
+document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => {
+  const box = document.getElementById(b.dataset.copy); box.open = true;
+  copy(box.querySelector("pre"), t => b.nextElementSibling.textContent = t);
 });
+document.querySelectorAll(".mini").forEach(b => b.onclick = () => copy(b.previousElementSibling, t => b.textContent = t));
 </script></body></html>

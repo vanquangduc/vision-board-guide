@@ -1,21 +1,61 @@
 # Tự làm vision board 2027 của riêng bạn
 
-Bạn không cần biết lập trình. Bạn trả lời vài câu hỏi, AI dựng cho bạn một trang web, rồi bạn nhờ nó sửa dần đến khi ưng.
+Bạn không cần biết lập trình. Bạn trả lời vài câu hỏi, AI dựng cho bạn một trang web, rồi bạn nhờ nó sửa dần đến khi ưng. Xem video giới thiệu (tiếng Anh, có tiếng) trước nhé:
 
-## Chuẩn bị (5 phút)
+{video}
 
-- Một tài khoản [claude.ai](https://claude.ai), dùng trên laptop cho dễ.
-- Vài tấm ảnh bạn thích (không bắt buộc, thêm sau cũng được).
-- Ảnh chụp 1–3 giao diện bạn thấy đẹp (Pinterest, app đang dùng). Rất đáng làm: đỡ phải sửa đi sửa lại.
+## Chọn một trong hai cách
 
-## Các bước
+| | Cách A: Claude web | Cách B: Claude Code |
+|---|---|---|
+| Phí | Dùng được gói Free (có giới hạn lượt) | **Cần gói trả phí** (Pro trở lên), gói Free không dùng được |
+| Cài đặt | Không cần cài gì | Cài app Claude trên máy tính |
+| Ai làm | Bạn tự tải file, tự bấm | Claude tự tạo file, tự kiểm tra, tự đẩy lên GitHub khi bạn đồng ý |
 
-1. Mở claude.ai, tạo cuộc trò chuyện mới.
-2. Mở file `PROMPT.md`, chép **toàn bộ** phần trong khung và dán vào, rồi gửi.
-3. Trả lời từng câu. Cứ viết như nói chuyện, không cần hay.
+Chưa chắc thì chọn **cách A**.
+
+Chuẩn bị chung: vài tấm ảnh bạn thích (thêm sau cũng được) và 1–3 ảnh chụp giao diện bạn thấy đẹp.
+
+## Cách A: Claude web {#cach-a}
+
+1. Mở [claude.ai](https://claude.ai), đăng ký hoặc đăng nhập, tạo cuộc trò chuyện mới.
+2. Chép prompt **Tiếng Việt** (hoặc **English**) ở [cuối trang](#prompt), dán vào rồi gửi.
+3. Trả lời từng câu. Cứ viết như nói chuyện.
 4. Đọc bản tóm tắt, thấy đúng thì bảo "xây đi".
 5. Tải file `.html` về, bấm đúp để mở bằng Chrome hoặc Edge.
-6. Dùng thử, rồi nhắn AI sửa. Mỗi lần nói 1–3 ý cụ thể.
+6. Dùng thử, rồi nhắn sửa. Mỗi lần nói 1–3 ý cụ thể.
+
+## Cách B: Claude Code (tự động hơn) {#cach-b}
+
+1. Cài app Claude cho [Windows](https://claude.ai/claude-code/desktop-download?platform=win) hoặc [macOS](https://claude.ai/claude-code/desktop-download?platform=mac), đăng nhập bằng tài khoản có gói trả phí, mở tab **Code**.
+2. Tạo một thư mục trống, ví dụ `vision-board`, rồi chọn thư mục đó trong app.
+3. Chép prompt **Claude Code** (tiếng Việt hoặc English) ở [cuối trang](#prompt), dán vào rồi gửi.
+4. Trả lời câu hỏi. Claude tự viết file, tự mở thử, tự sửa.
+5. Khi Claude xin phép chạy lệnh, **đọc rồi mới bấm đồng ý**. Không hiểu thì hỏi "lệnh này làm gì?".
+
+Thích dùng terminal hơn app? Cài bằng một trong hai lệnh rồi gõ `claude` trong thư mục đó.
+
+Windows (PowerShell):
+
+```
+irm https://claude.ai/install.ps1 | iex
+```
+
+macOS:
+
+```
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+### Bạn đưa gì cho Claude để nó làm hộ
+
+| Đưa được | Không bao giờ đưa |
+|---|---|
+| Tên đăng nhập GitHub | Mật khẩu, mã xác nhận, token |
+| Project URL và publishable key của Supabase | `secret` key, `service_role` key |
+| Ảnh, mục tiêu, sở thích màu sắc | Số thẻ, số tài khoản, giấy tờ |
+
+Đăng nhập thì **bạn tự làm** trong cửa sổ trình duyệt mà công cụ mở ra.
 
 ## Cách nhờ sửa cho trúng ý
 
@@ -32,6 +72,31 @@ Gửi kèm ảnh chụp màn hình khi báo lỗi.
 - File chứa mục tiêu và chuyện riêng của bạn. **Đừng đăng lên web công khai** hay gửi cho người bạn không muốn đọc.
 - Đừng gõ mật khẩu, số thẻ, số tài khoản vào cuộc trò chuyện.
 - Trước khi thay bằng file mới, bấm **tải bản sao lưu** trong app.
+
+## Tạo tài khoản GitHub và đưa app lên mạng {#github}
+
+Chỉ cần khi bạn muốn mở app trên điện thoại hoặc gửi link. Dùng trên một máy thì bỏ qua.
+
+### 1. Tạo tài khoản
+
+1. Mở [github.com/signup](https://github.com/signup), nhập email, mật khẩu và tên đăng nhập. Tên này sẽ hiện trong link của bạn.
+2. Nhập mã xác nhận GitHub gửi vào email, rồi đăng nhập. Gói miễn phí là đủ.
+3. Nên bật xác thực hai lớp: **Settings → Password and authentication**.
+
+### 2. Nhớ trước khi đăng
+
+Trang GitHub Pages là **công khai**, mà app chứa chuyện riêng của bạn. Chỉ đăng **bản đã khóa bằng mật khẩu** (mã hóa). Prompt Claude Code đã yêu cầu làm việc này; nếu dùng Claude web, hãy nhắn: "làm cho mình bản khóa bằng mật khẩu, mã hóa AES, để đăng lên GitHub Pages".
+
+### 3a. Nhờ Claude Code đăng (cách B)
+
+Nhắn: "Đưa bản khóa lên GitHub Pages giúp mình, tên GitHub của mình là ...". Claude sẽ xin phép cài công cụ `gh` rồi mở trang đăng nhập GitHub cho bạn tự đăng nhập.
+
+### 3b. Tự đăng bằng tay (cách A)
+
+1. Trên GitHub bấm **+ → New repository**, đặt tên, chọn **Public**, bấm **Create repository**.
+2. Bấm **uploading an existing file**, đổi tên file app đã khóa thành `index.html`, kéo vào, bấm **Commit changes**.
+3. Vào **Settings → Pages → Deploy from a branch**, chọn **main** và **/ (root)**, bấm **Save**.
+4. Đợi 1–2 phút, mở `https://TEN-CUA-BAN.github.io/TEN-REPO/`.
 
 ## Đồng bộ laptop và điện thoại bằng Supabase (làm sau, khi đã ưng app)
 
@@ -88,10 +153,10 @@ Bạn cần **Project URL** và **publishable key** (hoặc `anon` key). Hai th�
 
 ### 5. Nhờ AI thêm đồng bộ
 
-Bấm **Chép prompt đồng bộ** ở cuối trang, dán vào đúng cuộc trò chuyện đã làm app. Nhận file mới thì mở lên, đăng nhập bằng email và mật khẩu ở bước 3, trên cả hai máy.
+Chép prompt **Thêm đồng bộ Supabase** ở [cuối trang](#prompt), dán vào đúng cuộc trò chuyện đã làm app. Nhận file mới thì mở lên, đăng nhập bằng email và mật khẩu ở bước 3, trên cả hai máy.
 
 Trước khi thay file, nhớ tải bản sao lưu. Đổi một thứ trên máy này, xem máy kia có nhận được không rồi mới yên tâm dùng.
 
 ## Mở app trên điện thoại
 
-Hỏi AI: "làm sao mở app này trên điện thoại của mình mà không ai khác đọc được?".
+Mở link GitHub Pages ở trên bằng điện thoại, nhập mật khẩu khóa, rồi chọn **Thêm vào màn hình chính** trong menu trình duyệt.
