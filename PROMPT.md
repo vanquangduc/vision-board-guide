@@ -37,7 +37,13 @@ Kế hoạch
 Sáu màn hình: Home, Vision, Today, Goals, Year, Edit
 - Home: bánh xe mục tiêu với từ của năm ở giữa, chạm từng phần để sang màn hình tương ứng, vòng 52 tuần sáng lên theo việc đã làm, vài ảnh của mình trôi quanh, đếm ngược ngày, nút mở Today.
 - Vision: tường ảnh có khung (mỗi mục tiêu 3 khung) và từ của năm. Chạm một khung thì bung cửa sổ bảng ảnh của mục tiêu đó; trong đó thêm được nhiều ảnh một lúc, chạm ảnh để đổi hoặc xóa (hỏi lại trước khi xóa), và có nút sang kế hoạch của mục tiêu. Mỗi mục tiêu một kiểu bảng ảnh khác nhau, hợp chủ đề. Bên dưới là vòng tiến độ, bộ đếm cộng trừ và các mốc tháng của từng mục tiêu.
-- Nút "Make my wallpaper" trong Vision: ghép ảnh của mình thành một hình nền bằng canvas. Chọn điện thoại (1170x2532, hoặc đúng cỡ máy mình đã nói) hay laptop; kiểu Board (sổ dán ảnh: băng keo, ghim, giấy note) hay Collage (ghép kín); với điện thoại chọn màn hình chính hay màn hình khóa (chừa chỗ cho đồng hồ). Có nút trộn lại, xem trước và lưu ảnh. TUYỆT ĐỐI không in tên mục tiêu hay chuyện riêng lên hình nền, chỉ in từ của năm và câu chung chung; nhắc mình rằng ai nhìn màn hình cũng thấy ảnh.
+- Nút "Make my wallpaper" trong Vision: ghép ảnh thành một hình nền bằng canvas. Chọn điện thoại (1170x2532, hoặc đúng cỡ máy mình đã nói) hay laptop; với điện thoại chọn màn hình chính (bảng nằm giữa, gần kín) hay màn hình khóa (chừa phần trên cho đồng hồ). Có Shuffle, xem trước và lưu ảnh. TUYỆT ĐỐI không in tên mục tiêu hay chuyện riêng lên hình nền, chỉ in từ của năm và câu chung chung; nhắc mình rằng ai nhìn màn hình cũng thấy ảnh.
+  - Mục tiêu nào cũng phải có mặt. Kho ảnh của mỗi mục tiêu là mọi ảnh mình đã tải lên cho nó; chưa có thì dùng ảnh khung mẫu, không có gì thì một mảnh giấy note.
+  - Lựa chọn "Mix" (mặc định): mỗi mục tiêu hiện khoảng nửa kho ảnh, tối đa 3 tấm; bấm Shuffle thì ĐỔI SANG ẢNH KHÁC (xoay vòng cho hết kho) và đổi cả vị trí. Lựa chọn "All photos": hiện đủ, Shuffle chỉ đổi chỗ.
+  - Ảnh giống nhau trong cùng mục tiêu (kể cả khác cỡ, khác độ nén) chỉ hiện một lần: so bằng hình thu nhỏ, đừng chỉ so chuỗi.
+  - Kiểu "Board" phải giống bảng dán tay thật, không được thẳng hàng như lưới: nền xanh đêm; từng ảnh là một tấm polaroid rời, to nhỏ khác nhau, nghiêng 2-6 độ, chồng mép nhẹ nhưng ảnh nào cũng còn thấy rõ; băng keo, ghim; vài giấy note câu ngắn chung chung; hình vẽ nguệch ngoạc (sao, tim, mũi tên); chữ viết tay (font Caveat); biển "my vision / từ của năm / 2027" nằm ngang trên cùng. Ảnh cùng mục tiêu nằm gần nhau, mỗi mục tiêu một dòng chú thích chung chung.
+  - Kiểu "Collage": ngay ngắn, mỗi mục tiêu một cụm ảnh viền màu riêng, một ô là từ của năm.
+- Trong bảng ảnh của mỗi mục tiêu, chạm một ảnh thì có nút "Set as card cover" để chọn ảnh đại diện cho thẻ ở tab Vision; ảnh đang chọn có nhãn "Cover", không ảnh nào bị xóa. Bấm thẻ thì thẻ nảy lên, bảng ảnh bung ra từ đúng thẻ đó, ảnh rơi vào lần lượt; đóng thì thu về thẻ (tắt hiệu ứng khi máy bật giảm chuyển động).
 - Today: đúng 3 việc để đánh dấu, một câu tự động viên, chuỗi ngày và 14 chấm gần nhất, đếm ly nước (nếu mình muốn), mức năng lượng Gentle / Good / Great (chọn Gentle thì việc chưa làm chuyển sang bản nhẹ, chọn mức khác thì trở lại).
 - Goals: chọn từng mục tiêu, thấy bảng ảnh của nó, lý do, hạn, và dòng thời gian từng tháng có nút đánh dấu mốc đã đạt.
 - Year: tổng số việc đã làm, số ngày có làm, chuỗi hiện tại và dài nhất, tuần này, 52 tuần, tiến độ từng mục tiêu, một lá thư ngắn từ chính mình trong tương lai.
@@ -48,7 +54,7 @@ Sáu màn hình: Home, Vision, Today, Goals, Year, Edit
 
 Nếu code quá dài cho một lượt, hãy chia làm hai đợt: đợt 1 là kế hoạch, Today, Goals, Edit; đợt 2 là Home, bảng ảnh, hình nền, Year. Mỗi đợt đều đưa file chạy được.
 
-Trước khi đưa file, tự kiểm tra: đủ 3 việc mỗi ngày qua nhiều ngày giả lập, thêm và xóa ảnh được, tạo được hình nền, không lỗi, không tràn ngang trên điện thoại, file kết thúc bằng </html>. Nói rõ phần nào bạn chưa kiểm tra được.
+Trước khi đưa file, tự kiểm tra: đủ 3 việc mỗi ngày qua nhiều ngày giả lập, thêm và xóa ảnh được, tạo được hình nền có đủ mọi mục tiêu, Shuffle ở chế độ Mix ra ảnh khác, nhìn hình nền Board bằng ảnh chụp xem đã giống bảng dán tay chưa, không lỗi, không tràn ngang trên điện thoại, file kết thúc bằng </html>. Nói rõ phần nào bạn chưa kiểm tra được.
 
 BƯỚC 3: SỬA DẦN
 Đưa file, hướng dẫn mở trong 2 dòng, rồi hỏi mình muốn đổi gì. Mỗi lần sửa giữ nguyên dữ liệu và ảnh mình đã lưu và đừng làm hỏng phần đang chạy tốt.
@@ -93,7 +99,13 @@ Plan
 Six screens: Home, Vision, Today, Goals, Year, Edit
 - Home: a goal wheel with my word of the year in the middle, tap a slice to open that screen, a ring of 52 weeks that lights up as I do things, a few of my photos floating around, a day countdown, a button that opens Today.
 - Vision: a wall of photo frames (3 per goal) and my word of the year. Tapping a frame opens that goal's photo board in a popup; there I can add many photos at once, tap a photo to change or remove it (confirm before removing), and jump to the goal's plan. Each goal gets a different board template that suits its topic. Below: a progress ring, a plus/minus counter and monthly milestones for each goal.
-- A "Make my wallpaper" button on Vision: compose my photos into a wallpaper with canvas. Choose phone (1170x2532, or my phone's size) or laptop; Board style (scrapbook: tape, pins, sticky notes) or Collage (tight grid); for a phone, Home screen or Lock screen (leave room for the clock). Shuffle, preview and save. NEVER print goal names or anything private on the wallpaper, only the word of the year and generic lines; remind me that anyone who sees my screen sees the photos.
+- A "Make my wallpaper" button on Vision: compose a wallpaper with canvas. Choose phone (1170x2532, or my phone's size) or laptop; for a phone, Home screen (board centred, nearly full) or Lock screen (leave the top for the clock). Shuffle, preview and save. NEVER print goal names or anything private on the wallpaper, only the word of the year and generic lines; remind me that anyone who sees my screen sees the photos.
+  - Every goal must appear. A goal's photo pool is every photo I uploaded for it; if none, use its sample frame photo; if nothing at all, a sticky note.
+  - "Mix" option (default): each goal shows about half its pool, at most 3; Shuffle SWAPS IN DIFFERENT PHOTOS (cycling through the pool) and also moves them. "All photos" option: show everything, Shuffle only rearranges.
+  - Identical pictures within a goal (even resized or recompressed) appear once: compare small thumbnails, not just strings.
+  - "Board" style must look like a real hand-pinned board, never a straight grid: night-blue background; each photo a separate polaroid, different sizes, tilted 2-6 degrees, edges overlapping slightly while every photo stays clearly visible; tape and pins; a few sticky notes with short generic lines; doodles (stars, hearts, arrows); handwritten font (Caveat); a wide "my vision / word of the year / 2027" banner on top. Photos of the same goal stay close together, one generic caption per goal.
+  - "Collage" style: tidy, one cluster of photos per goal with its own colour frame, one cell for the word of the year.
+- In a goal's photo board, tapping a photo offers "Set as card cover" to pick which picture represents that goal's card on Vision; the chosen one shows a "Cover" badge and nothing is deleted. Tapping a card makes it pop, the board grows out of that card and photos drop in one by one; closing shrinks it back (no animation when reduced motion is on).
 - Today: exactly 3 actions to tick, one encouraging line, the streak and the last 14 dots, water glasses (if I want them), energy Gentle / Good / Great (Gentle switches unfinished actions to the 5-minute versions, the others switch back).
 - Goals: pick a goal and see its photo board, why, deadline and a month-by-month timeline with a button to mark a step reached.
 - Year: total actions done, days I showed up, current and best streak, this week, 52 weeks, progress per goal, a short letter from my future self.
@@ -104,7 +116,7 @@ Photos
 
 If the code is too long for one reply, build in two rounds: round 1 is the plan, Today, Goals, Edit; round 2 is Home, photo boards, wallpaper, Year. Each round gives a working file.
 
-Before handing over, check: exactly 3 actions on many simulated days, photos can be added and removed, the wallpaper is generated, no errors, no sideways scroll on a phone, file ends with </html>. Say what you could not check.
+Before handing over, check: exactly 3 actions on many simulated days, photos can be added and removed, the wallpaper includes every goal, Shuffle in Mix mode shows different photos, look at a screenshot of the Board style to see it feels hand-pinned, no errors, no sideways scroll on a phone, file ends with </html>. Say what you could not check.
 
 STEP 3: IMPROVE
 Give me the file, how to open it in 2 lines, then ask what to change. Keep my saved data and photos and don't break what works.
@@ -211,7 +223,13 @@ Kế hoạch
 Sáu màn hình: Home, Vision, Today, Goals, Year, Edit
 - Home: bánh xe mục tiêu với từ của năm ở giữa, chạm từng phần để sang màn hình tương ứng, vòng 52 tuần sáng lên theo việc đã làm, vài ảnh của mình trôi quanh, đếm ngược ngày, nút mở Today.
 - Vision: tường ảnh có khung (mỗi mục tiêu 3 khung) và từ của năm. Chạm một khung thì bung cửa sổ bảng ảnh của mục tiêu đó; trong đó thêm được nhiều ảnh một lúc, chạm ảnh để đổi hoặc xóa (hỏi lại trước khi xóa), và có nút sang kế hoạch của mục tiêu. Mỗi mục tiêu một kiểu bảng ảnh khác nhau, hợp chủ đề. Bên dưới là vòng tiến độ, bộ đếm cộng trừ và các mốc tháng của từng mục tiêu.
-- Nút "Make my wallpaper" trong Vision: ghép ảnh của mình thành một hình nền bằng canvas. Chọn điện thoại (1170x2532, hoặc đúng cỡ máy mình đã nói) hay laptop; kiểu Board (sổ dán ảnh: băng keo, ghim, giấy note) hay Collage (ghép kín); với điện thoại chọn màn hình chính hay màn hình khóa (chừa chỗ cho đồng hồ). Có nút trộn lại, xem trước và lưu ảnh. TUYỆT ĐỐI không in tên mục tiêu hay chuyện riêng lên hình nền, chỉ in từ của năm và câu chung chung; nhắc mình rằng ai nhìn màn hình cũng thấy ảnh.
+- Nút "Make my wallpaper" trong Vision: ghép ảnh thành một hình nền bằng canvas. Chọn điện thoại (1170x2532, hoặc đúng cỡ máy mình đã nói) hay laptop; với điện thoại chọn màn hình chính (bảng nằm giữa, gần kín) hay màn hình khóa (chừa phần trên cho đồng hồ). Có Shuffle, xem trước và lưu ảnh. TUYỆT ĐỐI không in tên mục tiêu hay chuyện riêng lên hình nền, chỉ in từ của năm và câu chung chung; nhắc mình rằng ai nhìn màn hình cũng thấy ảnh.
+  - Mục tiêu nào cũng phải có mặt. Kho ảnh của mỗi mục tiêu là mọi ảnh mình đã tải lên cho nó; chưa có thì dùng ảnh khung mẫu, không có gì thì một mảnh giấy note.
+  - Lựa chọn "Mix" (mặc định): mỗi mục tiêu hiện khoảng nửa kho ảnh, tối đa 3 tấm; bấm Shuffle thì ĐỔI SANG ẢNH KHÁC (xoay vòng cho hết kho) và đổi cả vị trí. Lựa chọn "All photos": hiện đủ, Shuffle chỉ đổi chỗ.
+  - Ảnh giống nhau trong cùng mục tiêu (kể cả khác cỡ, khác độ nén) chỉ hiện một lần: so bằng hình thu nhỏ, đừng chỉ so chuỗi.
+  - Kiểu "Board" phải giống bảng dán tay thật, không được thẳng hàng như lưới: nền xanh đêm; từng ảnh là một tấm polaroid rời, to nhỏ khác nhau, nghiêng 2-6 độ, chồng mép nhẹ nhưng ảnh nào cũng còn thấy rõ; băng keo, ghim; vài giấy note câu ngắn chung chung; hình vẽ nguệch ngoạc (sao, tim, mũi tên); chữ viết tay (font Caveat); biển "my vision / từ của năm / 2027" nằm ngang trên cùng. Ảnh cùng mục tiêu nằm gần nhau, mỗi mục tiêu một dòng chú thích chung chung.
+  - Kiểu "Collage": ngay ngắn, mỗi mục tiêu một cụm ảnh viền màu riêng, một ô là từ của năm.
+- Trong bảng ảnh của mỗi mục tiêu, chạm một ảnh thì có nút "Set as card cover" để chọn ảnh đại diện cho thẻ ở tab Vision; ảnh đang chọn có nhãn "Cover", không ảnh nào bị xóa. Bấm thẻ thì thẻ nảy lên, bảng ảnh bung ra từ đúng thẻ đó, ảnh rơi vào lần lượt; đóng thì thu về thẻ (tắt hiệu ứng khi máy bật giảm chuyển động).
 - Today: đúng 3 việc để đánh dấu, một câu tự động viên, chuỗi ngày và 14 chấm gần nhất, đếm ly nước (nếu mình muốn), mức năng lượng Gentle / Good / Great (chọn Gentle thì việc chưa làm chuyển sang bản nhẹ, chọn mức khác thì trở lại).
 - Goals: chọn từng mục tiêu, thấy bảng ảnh của nó, lý do, hạn, và dòng thời gian từng tháng có nút đánh dấu mốc đã đạt.
 - Year: tổng số việc đã làm, số ngày có làm, chuỗi hiện tại và dài nhất, tuần này, 52 tuần, tiến độ từng mục tiêu, một lá thư ngắn từ chính mình trong tương lai.
@@ -222,7 +240,7 @@ Sáu màn hình: Home, Vision, Today, Goals, Year, Edit
 
 Nếu code quá dài cho một lượt, hãy chia làm hai đợt: đợt 1 là kế hoạch, Today, Goals, Edit; đợt 2 là Home, bảng ảnh, hình nền, Year. Mỗi đợt đều đưa file chạy được.
 
-Trước khi đưa file, tự kiểm tra: đủ 3 việc mỗi ngày qua nhiều ngày giả lập, thêm và xóa ảnh được, tạo được hình nền, không lỗi, không tràn ngang trên điện thoại, file kết thúc bằng </html>. Nói rõ phần nào bạn chưa kiểm tra được.
+Trước khi đưa file, tự kiểm tra: đủ 3 việc mỗi ngày qua nhiều ngày giả lập, thêm và xóa ảnh được, tạo được hình nền có đủ mọi mục tiêu, Shuffle ở chế độ Mix ra ảnh khác, nhìn hình nền Board bằng ảnh chụp xem đã giống bảng dán tay chưa, không lỗi, không tràn ngang trên điện thoại, file kết thúc bằng </html>. Nói rõ phần nào bạn chưa kiểm tra được.
 
 BƯỚC 3: SỬA DẦN
 Đưa file, hướng dẫn mở trong 2 dòng, rồi hỏi mình muốn đổi gì. Mỗi lần sửa giữ nguyên dữ liệu và ảnh mình đã lưu và đừng làm hỏng phần đang chạy tốt.
@@ -276,7 +294,13 @@ Plan
 Six screens: Home, Vision, Today, Goals, Year, Edit
 - Home: a goal wheel with my word of the year in the middle, tap a slice to open that screen, a ring of 52 weeks that lights up as I do things, a few of my photos floating around, a day countdown, a button that opens Today.
 - Vision: a wall of photo frames (3 per goal) and my word of the year. Tapping a frame opens that goal's photo board in a popup; there I can add many photos at once, tap a photo to change or remove it (confirm before removing), and jump to the goal's plan. Each goal gets a different board template that suits its topic. Below: a progress ring, a plus/minus counter and monthly milestones for each goal.
-- A "Make my wallpaper" button on Vision: compose my photos into a wallpaper with canvas. Choose phone (1170x2532, or my phone's size) or laptop; Board style (scrapbook: tape, pins, sticky notes) or Collage (tight grid); for a phone, Home screen or Lock screen (leave room for the clock). Shuffle, preview and save. NEVER print goal names or anything private on the wallpaper, only the word of the year and generic lines; remind me that anyone who sees my screen sees the photos.
+- A "Make my wallpaper" button on Vision: compose a wallpaper with canvas. Choose phone (1170x2532, or my phone's size) or laptop; for a phone, Home screen (board centred, nearly full) or Lock screen (leave the top for the clock). Shuffle, preview and save. NEVER print goal names or anything private on the wallpaper, only the word of the year and generic lines; remind me that anyone who sees my screen sees the photos.
+  - Every goal must appear. A goal's photo pool is every photo I uploaded for it; if none, use its sample frame photo; if nothing at all, a sticky note.
+  - "Mix" option (default): each goal shows about half its pool, at most 3; Shuffle SWAPS IN DIFFERENT PHOTOS (cycling through the pool) and also moves them. "All photos" option: show everything, Shuffle only rearranges.
+  - Identical pictures within a goal (even resized or recompressed) appear once: compare small thumbnails, not just strings.
+  - "Board" style must look like a real hand-pinned board, never a straight grid: night-blue background; each photo a separate polaroid, different sizes, tilted 2-6 degrees, edges overlapping slightly while every photo stays clearly visible; tape and pins; a few sticky notes with short generic lines; doodles (stars, hearts, arrows); handwritten font (Caveat); a wide "my vision / word of the year / 2027" banner on top. Photos of the same goal stay close together, one generic caption per goal.
+  - "Collage" style: tidy, one cluster of photos per goal with its own colour frame, one cell for the word of the year.
+- In a goal's photo board, tapping a photo offers "Set as card cover" to pick which picture represents that goal's card on Vision; the chosen one shows a "Cover" badge and nothing is deleted. Tapping a card makes it pop, the board grows out of that card and photos drop in one by one; closing shrinks it back (no animation when reduced motion is on).
 - Today: exactly 3 actions to tick, one encouraging line, the streak and the last 14 dots, water glasses (if I want them), energy Gentle / Good / Great (Gentle switches unfinished actions to the 5-minute versions, the others switch back).
 - Goals: pick a goal and see its photo board, why, deadline and a month-by-month timeline with a button to mark a step reached.
 - Year: total actions done, days I showed up, current and best streak, this week, 52 weeks, progress per goal, a short letter from my future self.
@@ -287,7 +311,7 @@ Photos
 
 If the code is too long for one reply, build in two rounds: round 1 is the plan, Today, Goals, Edit; round 2 is Home, photo boards, wallpaper, Year. Each round gives a working file.
 
-Before handing over, check: exactly 3 actions on many simulated days, photos can be added and removed, the wallpaper is generated, no errors, no sideways scroll on a phone, file ends with </html>. Say what you could not check.
+Before handing over, check: exactly 3 actions on many simulated days, photos can be added and removed, the wallpaper includes every goal, Shuffle in Mix mode shows different photos, look at a screenshot of the Board style to see it feels hand-pinned, no errors, no sideways scroll on a phone, file ends with </html>. Say what you could not check.
 
 STEP 3: IMPROVE
 Give me the file, how to open it in 2 lines, then ask what to change. Keep my saved data and photos and don't break what works.

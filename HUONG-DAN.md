@@ -12,7 +12,8 @@ Các prompt ở [cuối trang](#prompt) yêu cầu đủ những phần dưới 
 
 - **Home:** bánh xe mục tiêu để đi tới các màn hình, vòng 52 tuần, đếm ngược ngày.
 - **Vision:** tường ảnh có khung. Chạm một khung thì bung bảng ảnh của mục tiêu đó; thêm nhiều ảnh một lúc, đổi hoặc xóa ảnh. Mỗi mục tiêu một kiểu bảng riêng. Bên dưới là tiến độ và bộ đếm của từng mục tiêu.
-- **Make my wallpaper:** ghép ảnh thành hình nền điện thoại (1170×2532) hoặc laptop, kiểu **Board** (sổ dán ảnh) hoặc **Collage**, chọn màn hình chính hay màn hình khóa, trộn lại, lưu ảnh. Hình nền **không in tên mục tiêu**.
+- **Make my wallpaper:** ghép ảnh thành hình nền điện thoại (1170×2532) hoặc laptop. **Board** trông như bảng dán tay (polaroid nghiêng, băng keo, ghim, giấy note), **Collage** thì ngay ngắn. Mục tiêu nào cũng có mặt; **Shuffle** ở chế độ **Mix** đổi cả ảnh lẫn chỗ, **All photos** hiện đủ mọi ảnh. Hình nền **không in tên mục tiêu**.
+- **Ảnh đại diện:** trong bảng ảnh, chạm một ảnh rồi chọn **Set as card cover** để làm ảnh của thẻ mục tiêu.
 - **Today:** đúng 3 việc, đếm ly nước, mức năng lượng Gentle / Good / Great, chuỗi ngày.
 - **Goals:** bảng ảnh và kế hoạch từng tháng của mỗi mục tiêu.
 - **Year:** thống kê cả năm.
